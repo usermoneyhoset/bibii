@@ -1,0 +1,17 @@
+name = "manual-restock-announcer"
+main = "src/index.js"
+compatibility_date = "2026-12-04"
+workers_dev = true
+
+[vars]
+# Add products manually. This Worker never reads or changes SellAuth.
+PRODUCTS_JSON = "[]"
+
+# Discord server and authorized user IDs provided by the owner.
+ALLOWED_GUILD_ID = "1518624035460878367"
+ALLOWED_USER_IDS = "1223594249761587272"
+
+# Customize the announcement embed.
+BRAND_NAME = "SXC | Restock"
+FOOTER_TEXT = "Manual restock announcement"
+EMBED_COLOR = "15073406"
