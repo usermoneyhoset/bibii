@@ -4,14 +4,13 @@ compatibility_date = "2026-12-04"
 workers_dev = true
 
 [vars]
-# Add products manually. This Worker never reads or changes SellAuth.
-PRODUCTS_JSON = "[]"
+PRODUCTS_JSON = '[{"name":"Account Nitro Boost 3 Months","url":"https://darknorth.mysellauth.com/product/discord","price":"3.00 EUR"},{"name":"2026 Account","url":"https://darknorth.mysellauth.com/product/discord","price":"1.50 EUR"},{"name":"Decoration Gift Link","url":"https://darknorth.mysellauth.com/product/discord","price":"2.70 EUR"},{"name":"Basic Fit 2 Months Account","url":"https://darknorth.mysellauth.com/product/basicfit","price":"7.00 EUR"},{"name":"Basic Fit 2 Months Instant Account","url":"https://darknorth.mysellauth.com/product/basicfit","price":"11.00 EUR"},{"name":"Tech Basic Fit","url":"https://darknorth.mysellauth.com/product/basicfit","price":"50.00 EUR"},{"name":"Crunchyroll Mega Fan","url":"https://darknorth.mysellauth.com/product/crunchyroll","price":"2.00 EUR"},{"name":"Crunchyroll Fan","url":"https://darknorth.mysellauth.com/product/crunchyroll","price":"1.70 EUR"},{"name":"Netflix 4K FA Account","url":"https://darknorth.mysellauth.com/product/netflix","price":"2.00 EUR"},{"name":"Deezer Lifetime FA","url":"https://darknorth.mysellauth.com/product/deezer","price":"2.00 EUR"},{"name":"Spotify Lifetime","url":"https://darknorth.mysellauth.com/product/spotify-lifetime","price":"6.00 EUR"},{"name":"Gemini 18 Months Account","url":"https://darknorth.mysellauth.com/product/gemini-18-months-account","price":"6.00 EUR"},{"name":"Valorant 10-20 Skins FA","url":"https://darknorth.mysellauth.com/product/valorantskins","price":"13.99 EUR"},{"name":"Valorant 20-50 Skins FA","url":"https://darknorth.mysellauth.com/product/valorantskins","price":"25.99 EUR"},{"name":"Valorant 100-200 Skins FA","url":"https://darknorth.mysellauth.com/product/valorantskins","price":"64.99 EUR"},{"name":"Valorant 200-400 Skins FA","url":"https://darknorth.mysellauth.com/product/valorantskins","price":"319.99 EUR"},{"name":"Disney Plus FA","url":"https://darknorth.mysellauth.com/product/disney","price":"2.00 EUR"},{"name":"Discord 14x Boost 3 Months","url":"https://darknorth.mysellauth.com/product/boosts","price":"4.20 EUR"},{"name":"Customizable Discord 14x Boost 3 Months","url":"https://darknorth.mysellauth.com/product/boosts","price":"5.00 EUR"},{"name":"YouTube Premium","url":"https://darknorth.mysellauth.com/product/ytprem","price":"3.00 EUR"},{"name":"Apple Music 1-2 Months","url":"https://darknorth.mysellauth.com/product/applem","price":"4.50 EUR"},{"name":"Fortnite 500-1000 V-Bucks FA","url":"https://darknorth.mysellauth.com/product/fortnite-vbucks-fa","price":"2.60 EUR"},{"name":"Fortnite 1500-2500 V-Bucks FA","url":"https://darknorth.mysellauth.com/product/fortnite-vbucks-fa","price":"11.00 EUR"},{"name":"Fortnite 2500-5000 V-Bucks FA","url":"https://darknorth.mysellauth.com/product/fortnite-vbucks-fa","price":"17.00 EUR"},{"name":"Fortnite 5000-10000 V-Bucks FA","url":"https://darknorth.mysellauth.com/product/fortnite-vbucks-fa","price":"30.00 EUR"}]'
 
 # Discord server and authorized user IDs provided by the owner.
 ALLOWED_GUILD_ID = "1518624035460878367"
 ALLOWED_USER_IDS = "1223594249761587272"
 
 # Customize the announcement embed.
-BRAND_NAME = "SXC | Restock"
-FOOTER_TEXT = "Manual restock announcement"
+BRAND_NAME = "D4RK"
+FOOTER_TEXT = "restock announcement"
 EMBED_COLOR = "15073406"
